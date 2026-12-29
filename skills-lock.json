@@ -120,6 +120,14 @@
       "source": "iamaanahmad/agents-video-editing-skills",
       "sourceType": "github"
     },
+    "breakdown": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "1e36924ab982f0112fd7a661d0d92b6fad3d9585012b1181f7bd63a61b88d47a",
+      "installMode": "copy",
+      "skillPath": "skills/breakdown/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
     "captions-subtitles": {
       "commit": "263d96de152fb725e8e01b4c7d44ee4f02a0b8a7",
       "computedHash": "e1d3b86cb1712294c32ee110176a7f07055d43e5479631ace0258155f8ff55d7",
@@ -150,6 +158,14 @@
       "installMode": "copy",
       "skillPath": "skills/comfyui-ai-video/SKILL.md",
       "source": "iamaanahmad/agents-video-editing-skills",
+      "sourceType": "github"
+    },
+    "dan-koe": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "524cb4933923159ae7515aec7dead485f5e9ff192fad01620ec0bf5400dc2c5b",
+      "installMode": "copy",
+      "skillPath": "skills/dan-koe/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
       "sourceType": "github"
     },
     "demucs-stem-separation": {
@@ -192,6 +208,14 @@
       "source": "heygen-com/hyperframes",
       "sourceType": "github"
     },
+    "graph": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "92926d98e6cdd13dbe2094333aac9ac24ccf4623284af98aaa27dd55e0dfdeda",
+      "installMode": "copy",
+      "skillPath": "skills/graph/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
     "hyperframes": {
       "commit": "e3234d152f73953a1b285dc2ac931201b53ca0e0",
       "computedHash": "aeddba056e049e40eaf89cd489abc2ce0b1f56a48891b3c7a3f4f0a6d2e23254",
@@ -232,6 +256,14 @@
       "source": "iart-ai/motion-skills",
       "sourceType": "github"
     },
+    "kurzgesagt": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "0b1f5c9ba85120778aba5cd3c2b5007d73b595e82b3ef1add9b2098ad1e7a8f8",
+      "installMode": "copy",
+      "skillPath": "skills/kurzgesagt/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
     "logo-animation": {
       "commit": "1af52293e16d104cf95e2f56f8b13b73a1e5d476",
       "computedHash": "5b18221b1d6f302bd57e41c9509406cd338eb9d78827a44c69b05a77540e22da",
@@ -256,12 +288,36 @@
       "source": "iamaanahmad/agents-video-editing-skills",
       "sourceType": "github"
     },
+    "map-route": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "ecd929932a8b3377d431809d798479924f38086078fdf3e26f0f9549014fbaf6",
+      "installMode": "copy",
+      "skillPath": "skills/map-route/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
     "media-use": {
       "commit": "e3234d152f73953a1b285dc2ac931201b53ca0e0",
       "computedHash": "f58df7868c49ecf1c3e5ac5646e253b66615fbb4750df658aa1a910f7f6859c1",
       "installMode": "copy",
       "skillPath": "skills/media-use/SKILL.md",
       "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "minecraft": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "f9f0677a6d8466b4296ffba0db7f445a0ebf7295ae197a4cf4ea38d31361afd5",
+      "installMode": "copy",
+      "skillPath": "skills/minecraft/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
+    "minimalistic-graphics": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "1e6490a7d51fc0274466f4b4e2469985a2a82732625f8228dee4d2f6e0e3e3f4",
+      "installMode": "copy",
+      "skillPath": "skills/minimalistic-graphics/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
       "sourceType": "github"
     },
     "motion-art-direction": {
@@ -310,6 +366,14 @@
       "installMode": "copy",
       "skillPath": "skills/platform-export/SKILL.md",
       "source": "iamaanahmad/agents-video-editing-skills",
+      "sourceType": "github"
+    },
+    "ps2": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "f9156194d864711234757a9b2888135721892ada6538061490360c6704a39602",
+      "installMode": "copy",
+      "skillPath": "skills/ps2/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
       "sourceType": "github"
     },
     "rembg-background-cutouts": {
@@ -472,6 +536,14 @@
       "source": "heygen-com/hyperframes",
       "sourceType": "github"
     },
+    "roblox": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "3675e8196a3591e7ca6a74d4619be0b9a930e1e61120342ac0c2ac7d46b1ee7c",
+      "installMode": "copy",
+      "skillPath": "skills/roblox/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
     "screen-recording-demos": {
       "commit": "263d96de152fb725e8e01b4c7d44ee4f02a0b8a7",
       "computedHash": "3163cc49e91085035dbda87b340c7fdd452fa57efa7ab53f85742446d594ddf2",
@@ -488,12 +560,28 @@
       "source": "iart-ai/motion-design-skills",
       "sourceType": "github"
     },
+    "sims": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "1e79b888602c898311df72090b5c3e0c5c3d276de0fc09fd2fc704b9b10f7e90",
+      "installMode": "copy",
+      "skillPath": "skills/sims/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
     "slideshow": {
       "commit": "e3234d152f73953a1b285dc2ac931201b53ca0e0",
       "computedHash": "eff3c03fa826cf6005966b4cdd175ca88bd3e5ab5ecb5dc774ed39b29491ddbc",
       "installMode": "copy",
       "skillPath": "skills/slideshow/SKILL.md",
       "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "stick-figure": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "f171689399948f42119fa6ab41af301896af1c2ad317ba8ffbf592a61c645fb6",
+      "installMode": "copy",
+      "skillPath": "skills/stick-figure/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
       "sourceType": "github"
     },
     "style-sampling": {
@@ -582,6 +670,30 @@
       "installMode": "copy",
       "skillPath": "skills/voiceover-tts/SKILL.md",
       "source": "iamaanahmad/agents-video-editing-skills",
+      "sourceType": "github"
+    },
+    "vox": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "e015ac957aac3525aaa1cca0073b07534f6d1ec30cf5a58fe3aa9898a3909206",
+      "installMode": "copy",
+      "skillPath": "skills/vox/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
+    "zach-3d-films": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "3463dc049c4fa1b69678bbbd3f0e31854c7d02ebb6aadd9dcb82c7c7c2a9c35b",
+      "installMode": "copy",
+      "skillPath": "skills/zach-3d-films/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
+      "sourceType": "github"
+    },
+    "zach-d-films": {
+      "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+      "computedHash": "621456c67eee23dd30c8354a9396e0c3dc6adfdf47bcea7900992c173b30ea13",
+      "installMode": "copy",
+      "skillPath": "skills/zach-d-films/SKILL.md",
+      "source": "artemnovitckii/claude-animation-skills",
       "sourceType": "github"
     }
   },

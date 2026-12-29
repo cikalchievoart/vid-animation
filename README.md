@@ -2,7 +2,7 @@
 
 Agent skills for video animation, motion graphics, Remotion, HyperFrames, and anti-slop quality checks, stored under [`.agents/skills/`](./.agents/skills) with lockfile tracking in [`skills-lock.json`](./skills-lock.json).
 
-Total: **74 skills** (73 tracked in `skills-lock.json`, 1 copied manually).
+Total: **90 skills** (87 tracked in `skills-lock.json`, 3 copied manually).
 
 ## Restore or Update
 
@@ -109,3 +109,23 @@ npx -y skills@latest update
 - `no-slop-motion`
 
 *(Copied directly into `.agents/skills/no-slop-motion` and not added to `skills-lock.json` because upstream `SKILL.md` had an unquoted colon in its YAML `description` field that caused `npx skills add` to skip it. The `description` value has been quoted here so YAML parsers load it cleanly.)*
+
+### `artemnovitckii/claude-animation-skills` (16 + shared `kit/`)
+- `anthropic` *(copied manually)*
+- `breakdown`
+- `dan-koe`
+- `graph`
+- `kurzgesagt`
+- `low-poly` *(copied manually)*
+- `map-route`
+- `minecraft`
+- `minimalistic-graphics`
+- `ps2`
+- `roblox`
+- `sims`
+- `stick-figure`
+- `vox`
+- `zach-3d-films`
+- `zach-d-films`
+
+*(Shared runtime helpers, fonts, and setup scripts are stored in [`.agents/kit/`](./.agents/kit), matching the relative `../../kit` path expected by these skills. `anthropic` and `low-poly` were copied manually and not added to `skills-lock.json` because upstream `SKILL.md` had unquoted colons in their YAML `description` fields; both have been quoted here so YAML parsers load them cleanly.)*
