@@ -6,3 +6,6 @@ videos/*/out/snaps/
 .agents/kit/models/
 __pycache__/
 *.pyc
+videos/*/.work/
+videos/*/out/.*.mp4
+

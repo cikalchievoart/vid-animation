@@ -1,6 +1,14 @@
 {
+  "title": "Miko Character Showcase",
   "duration": 6.0,
   "scene": "scene.js",
-  "character": "miko",
+  "cast": ["miko"],
+  "audio": {
+    "bgm": "assets/audio/bgm/roblox-story-backsound.mp3",
+    "bgmStart": 0,
+    "bgmVolume": 0.25,
+    "fadeIn": 0.25,
+    "fadeOut": 0.8
+  },
   "out": "out/miko-showcase.mp4"
 }

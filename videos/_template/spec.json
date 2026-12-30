@@ -1,0 +1,15 @@
+{
+  "title": "__TITLE__",
+  "duration": __DURATION__,
+  "scene": "scene.js",
+  "cast": ["miko"],
+  "audio": {
+    "bgm": "assets/audio/bgm/roblox-story-backsound.mp3",
+    "bgmStart": 0,
+    "bgmVolume": 0.25,
+    "fadeIn": 0.3,
+    "fadeOut": 0.8,
+    "sfx": []
+  },
+  "out": "__OUT__"
+}
