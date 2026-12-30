@@ -1,0 +1,45 @@
+{
+  "id": "miko",
+  "name": "Miko",
+  "role": "main-character",
+  "style": "roblox",
+  "spec": {
+    "skin": "#e8b892",
+    "shirt": "#f7f8fa",
+    "collar": "#eef1f6",
+    "shirtGraphic": {
+      "style": "lolWink",
+      "text": "LOL",
+      "color": "#18181b"
+    },
+    "jacket": {
+      "color": "#2563eb",
+      "trim": "#1d4ed8",
+      "zipper": "#d8dfe8",
+      "open": true,
+      "longSleeve": true
+    },
+    "jeans": {
+      "color": "#2b4368",
+      "stitch": "#a68352",
+      "belt": "#222630",
+      "buckle": "#c8cdd6",
+      "cuff": "#385684"
+    },
+    "pants": "#2b4368",
+    "shoes": "#f3f4f6",
+    "sole": "#ffffff",
+    "shoeAccent": "#2563eb",
+    "hair": [
+      "twoBlock",
+      "#1e1d22",
+      {
+        "undercut": "#2b2a31",
+        "part": "center"
+      }
+    ],
+    "face": {
+      "brow": "#1e1b1f"
+    }
+  }
+}

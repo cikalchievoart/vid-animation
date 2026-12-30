@@ -1,0 +1,6 @@
+{
+  "duration": 6.0,
+  "scene": "scene.js",
+  "character": "miko",
+  "out": "out/miko-showcase.mp4"
+}

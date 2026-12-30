@@ -1,0 +1,8 @@
+.work/
+videos/*/out/snaps/
+.agents/kit/node_modules/
+.agents/kit/vendor/
+.agents/kit/.venv/
+.agents/kit/models/
+__pycache__/
+*.pyc
