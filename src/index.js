@@ -10,6 +10,11 @@ export {
   once, shaded, block, ball, tube, lathe, plastic, glowing, add, group, paint, mergeGeos,
 } from './core/geometry.js';
 
+export {
+  pbrAsphalt, pbrSidewalk, pbrBrick, pbrClapboard, pbrRoofTiles, pbrWoodPlanks, pbrMetal, pbrGrass,
+  makePBRMaterial,
+} from './core/pbr.js';
+
 export { makeStage } from './core/stage.js';
 export { INK, FACES, faceTexture } from './core/faces.js';
 export { setFace, REST, pose, mix, POSES, hopPath, popPieces } from './core/poses.js';
@@ -31,4 +36,10 @@ export {
   makeStudioSet,
   PROPS, makeStreet, CHALK, chalk, chalkboard, makeRoom,
   makeLava, makeBreakingFloor, makeSplash, makePuffs, makePapers,
+  makeAtmosphericSky, makeVolumetricClouds, makeGpuParticles,
+  makeRichHouse, makeMailbox, makeFlowerPot, makeSedan, makeSportsCar, makeSchoolBus,
+  makeParkBench, makeLamppost, makeRichTree, makeClothesline, makeMiniSoccerField,
+  makeMoneyStack, makeMoneyWave, makeWifiRouter, makeBroom, makeDishCounter,
+  makePiggyBank, makeTupperwareTable, makeMegaphone, makeSmartphone,
+  makeNeighborhood,
 } from './world/index.js';

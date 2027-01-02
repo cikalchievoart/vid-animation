@@ -1,14 +1,134 @@
 {
-  "title": "Miko Character Showcase",
-  "duration": 6.0,
+  "title": "Tiap Diomelin, Dapat Sejuta",
+  "duration": 57.22,
   "scene": "scene.js",
-  "cast": ["miko"],
+  "cast": [
+    "miko"
+  ],
+  "beats": [
+    0.0,
+    4.18,
+    8.871,
+    13.748,
+    18.254,
+    22.852,
+    27.636,
+    31.445,
+    35.718,
+    39.619,
+    43.057,
+    47.516,
+    51.974,
+    56.619
+  ],
   "audio": {
     "bgm": "assets/audio/bgm/roblox-story-backsound.mp3",
     "bgmStart": 0,
-    "bgmVolume": 0.25,
-    "fadeIn": 0.25,
-    "fadeOut": 0.8
+    "bgmVolume": 0.22,
+    "fadeIn": 0.35,
+    "fadeOut": 1.2,
+    "duck": true,
+    "sfx": [
+      {
+        "path": "assets/audio/sfx/ep00/pop-float.wav",
+        "at": 1.045,
+        "volume": 0.55
+      },
+      {
+        "path": "assets/audio/sfx/ep00/ding.wav",
+        "at": 6.76,
+        "volume": 0.52
+      },
+      {
+        "path": "assets/audio/sfx/ep00/clunk.wav",
+        "at": 9.603,
+        "volume": 0.52
+      },
+      {
+        "path": "assets/audio/sfx/ep00/boing.wav",
+        "at": 12.041,
+        "volume": 0.5
+      },
+      {
+        "path": "assets/audio/sfx/ep00/whip-whoosh.wav",
+        "at": 13.748,
+        "volume": 0.56
+      },
+      {
+        "path": "assets/audio/sfx/ep00/ding.wav",
+        "at": 16.226,
+        "volume": 0.48
+      },
+      {
+        "path": "assets/audio/sfx/ep00/pop-float.wav",
+        "at": 20.323,
+        "volume": 0.54
+      },
+      {
+        "path": "assets/audio/sfx/ep00/record-scratch.wav",
+        "at": 23.809,
+        "volume": 0.5
+      },
+      {
+        "path": "assets/audio/sfx/ep00/whoosh-up.wav",
+        "at": 25.722,
+        "volume": 0.52
+      },
+      {
+        "path": "assets/audio/sfx/ep00/megaphone-beep.wav",
+        "at": 28.969,
+        "volume": 0.52
+      },
+      {
+        "path": "assets/audio/sfx/ep00/low-rumble.wav",
+        "at": 32.086,
+        "volume": 0.56
+      },
+      {
+        "path": "assets/audio/sfx/ep00/low-rumble.wav",
+        "at": 36.303,
+        "volume": 0.58
+      },
+      {
+        "path": "assets/audio/sfx/ep00/jump-whoosh.wav",
+        "at": 40.238,
+        "volume": 0.54
+      },
+      {
+        "path": "assets/audio/sfx/ep00/paper-flutter.wav",
+        "at": 41.613,
+        "volume": 0.5
+      },
+      {
+        "path": "assets/audio/sfx/ep00/idea-chime.wav",
+        "at": 44.618,
+        "volume": 0.54
+      },
+      {
+        "path": "assets/audio/sfx/ep00/thud-settle.wav",
+        "at": 45.955,
+        "volume": 0.6
+      },
+      {
+        "path": "assets/audio/sfx/ep00/cheer.wav",
+        "at": 47.873,
+        "volume": 0.48
+      },
+      {
+        "path": "assets/audio/sfx/ep00/record-scratch.wav",
+        "at": 50.28,
+        "volume": 0.48
+      },
+      {
+        "path": "assets/audio/sfx/ep00/clunk.wav",
+        "at": 55.318,
+        "volume": 0.56
+      }
+    ],
+    "vo": "assets/audio/vo/ep00-vo.mp3",
+    "voVolume": 1.0,
+    "normalize": true,
+    "targetLufs": -14.0
   },
   "out": "out/miko-showcase.mp4"
 }

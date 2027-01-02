@@ -4,11 +4,12 @@ import { W, H, lerp, wobble } from './math.js';
 
 export const SAFE_ZONE = { top: 220, bottom: 1500, side: 100 };
 
-// caption(text, { t0, t1, x, y, size }) returns draw(t). t1 = Infinity holds to the end
-export function caption(text, { t0, t1 = Infinity, x = 540, y = 1130, size = 100, tilt = 0, hit = 1.35 }) {
+// caption(text, { t0, t1, x, y, size, color }) returns draw(t). t1 = Infinity holds to the end
+export function caption(text, { t0, t1 = Infinity, x = 540, y = 1130, size = 100, tilt = 0, hit = 1.35, color = '#ffffff' }) {
   const svg = document.getElementById('words');
   const el = document.createElementNS('http://www.w3.org/2000/svg', 'text'), sh = el.cloneNode();
   for (const e of [sh, el]) { e.textContent = text; e.style.fontSize = size + 'px'; e.style.strokeWidth = size * .19 + 'px'; e.style.letterSpacing = '.025em'; svg.append(e); }
+  el.style.fill = color;
   sh.style.fill = sh.style.stroke = 'rgba(20,14,18,.35)';
   return (t, dx = 0, dy = 0) => {
     const a = t - t0, on = a >= 0 && t < t1, s = a < .07 ? lerp(hit, .93, a / .07) : 1 + .07 * wobble(a - .07, 30, 9) + .012 * Math.sin(t * 5);
